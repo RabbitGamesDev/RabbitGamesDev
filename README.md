@@ -1,388 +1,336 @@
+
+<!-- ========================================================= -->
+<!-- RGS LABS™ — RABBITGAMESDEV PROFILE README v3                -->
+<!-- Software & Product Development                              -->
+<!-- ========================================================= -->
+
 <div align="center">
 
-  <img src="assets/banners/banner-main.png" width="100%" alt="RGS Labs Banner"/>
-
-  <br><br>
-
-  <h1>⚡ RGS Labs™</h1>
-  <h3><i>Building technology people genuinely enjoy using.</i></h3>
-
-  <p>
-    <b>Independent Software Studio</b> • Artificial Intelligence • Developer Tools • Interactive Web • Game Development
-  </p>
-
-  <p align="center">
-    <code>HELIOS</code> • <code>DataForge CLI</code> • <code>MyTicket</code> • <code>The Future of RGS Labs™</code>
-  </p>
+  <img src="assets/banners/banner-main.png" alt="RGS Labs — Technology, AI & Digital Experiences" width="100%">
 
   <br>
 
-  <!-- Navigation & Social Badges -->
-  <a href="https://rabbitgamesdev.github.io/RGS-Labs/">
-    <img src="https://img.shields.io/badge/🌐_Official_Website-2563EB?style=for-the-badge&logoColor=white" alt="Website"/>
+  <a href="https://github.com/RabbitGamesDev">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Building+technology+for+what's+next.;From+ideas+to+real+products.;Software+%C2%B7+AI+%C2%B7+Digital+Experiences" alt="Typing SVG">
+  </a>
+
+  <br><br>
+
+  **Independent Technology Studio · Mexico**
+
+  Building software, intelligent tools and digital products.
+
+  <br>
+
+  <a href="https://github.com/RabbitGamesDev">
+    <img src="https://img.shields.io/badge/GitHub-RabbitGamesDev-181717?style=flat-square&logo=github&logoColor=white">
   </a>
   <a href="https://www.instagram.com/rgs_labs/">
-    <img src="https://img.shields.io/badge/_Instagram-CCFF00?style=for-the-badge&logo=instagram&logoColor=black" alt="Instagram"/>
+    <img src="https://img.shields.io/badge/Instagram-RGS_Labs-E4405F?style=flat-square&logo=instagram&logoColor=white">
   </a>
-  <a href="mailto:rgslabs.contact@gmail.com">
-    <img src="https://img.shields.io/badge/_Contact_Us-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://github.com/RabbitGamesDev">
-    <img src="https://img.shields.io/badge/GitHub_Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <a href="https://www.youtube.com/@RGS_Labs">
+    <img src="https://img.shields.io/badge/YouTube-RGS_Labs-FF0000?style=flat-square&logo=youtube&logoColor=white">
   </a>
 
   <br><br>
 
-  <!-- Realtime Profile Stats Badges -->
-  <img src="https://komarev.com/ghpvc/?username=RabbitGamesDev&style=for-the-badge&color=2563eb&label=Profile+Views" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/RabbitGamesDev?style=for-the-badge&color=0e75b6&logo=github" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/RabbitGamesDev?style=for-the-badge&color=f59e0b&logo=github" alt="Stars"/>
+  <img src="https://img.shields.io/badge/Focus-Software%20Development-7C3AED?style=flat-square">
+  <img src="https://img.shields.io/badge/Interests-AI%20%26%20Automation-A855F7?style=flat-square">
+  <img src="https://img.shields.io/badge/Origin-Mexico-181717?style=flat-square">
 
 </div>
 
-<br>
+---
+
+## 01 — About RGS Labs™
+
+**RGS Labs™** is an independent technology studio focused on building software, AI-powered tools and digital experiences.
+
+We turn ideas into practical products through experimentation, engineering and continuous improvement.
+
+Our work explores different areas of technology:
+
+- **Software Development** — Building applications, tools and digital products.
+- **Artificial Intelligence** — Exploring intelligent systems and AI-powered experiences.
+- **Automation** — Simplifying workflows and repetitive processes.
+- **Digital Experiences** — Creating modern websites, interfaces and interactive products.
+- **Product Development** — Taking ideas from early concepts to functional prototypes.
+
+Our long-term vision is to develop technology that is useful, accessible and built to evolve.
+
+> [!NOTE]
+> RGS Labs is based in Mexico. Spanish is our primary content language, while our technical documentation and development presence are primarily in English.
+
+---
+
+## 02 — What We Believe
+
+<div align="center">
+
+| PRINCIPLE | DESCRIPTION |
+|:---:|---|
+| **Build with Purpose** | Technology should solve meaningful problems. |
+| **Think Beyond Today** | Every product should have room to evolve. |
+| **Learn by Building** | Experimentation is part of engineering. |
+| **Keep Improving** | Good products are continuously refined. |
+
+</div>
+
+We believe that great products are not created in a single moment. They are developed through research, testing, iteration and persistence.
+
+---
+
+## 03 — Featured Projects
+
+A selection of projects developed within the RGS Labs ecosystem.
+
+### <img src="https://img.shields.io/badge/01-KAILO-F97316?style=flat-square" alt="KAILO"> — Business Management Platform
+
+<div align="center">
+  <img src="assets/projects/website-preview.png" alt="KAILO project preview" width="50%">
+</div>
+
+**KAILO** is our flagship SaaS product in development, designed to help business owners and teams organize their operations through a unified CRM experience.
+
+The long-term vision is to evolve beyond traditional customer management into a more comprehensive business management platform.
+
+**Current focus:**
+- CRM and customer management.
+- Workspace-based organization.
+- Team collaboration and role permissions.
+- A clear and approachable user experience.
+- A foundation for future business tools.
+
+<sub>Status: MVP design and development.</sub>
+
+---
+
+### <img src="https://img.shields.io/badge/02-DataForge%20CLI-7C3AED?style=flat-square" alt="DataForge CLI"> — AI-Powered Developer Toolkit
+
+<div align="center">
+  <img src="assets/projects/dataforge-preview.png" alt="DataForge CLI preview" width="50%">
+</div>
+
+**DataForge CLI** is a command-line developer tool designed to bring AI-powered assistance and useful development capabilities directly into the terminal.
+
+Its goal is to make technical workflows more accessible and efficient.
+
+**Highlights:**
+- Command-line interface.
+- AI-powered assistance.
+- Developer-oriented utilities.
+- Modular tool architecture.
+
+<sub>Status: Version 2.0.</sub>
+
+[Repository](https://github.com/RabbitGamesDev/DataForge-CLI) · [Website](https://rabbitgamesdev.github.io/DataForge-CLI_Website/)
+
+---
+
+### <img src="https://img.shields.io/badge/03-HELIOS-7C3AED?style=flat-square" alt="HELIOS"> — Personal AI Agent
+
+**HELIOS** is an experimental personal project inspired by the idea of a digital assistant capable of interacting with tools and helping manage different tasks.
+
+It is an exploration of AI agents, intelligent interfaces and assistant-oriented systems.
+
+**Areas of exploration:**
+- AI agent architecture.
+- Assistant interactions.
+- Tool integration.
+- Intelligent workflows.
+
+<sub>Status: Personal R&D project.</sub>
+
+---
+
+### <img src="https://img.shields.io/badge/04-MyTicket-7C3AED?style=flat-square" alt="MyTicket"> — Personal Finance Management
+
+<div align="center">
+  <img src="assets/projects/myticket-preview.png" alt="MyTicket project preview" width="50%">
+</div>
+
+**MyTicket** is a personal project created to help manage household expenses.
+
+Its current functionality includes scanning receipts and saving them to a history that can be used to track expenses.
+
+**Current focus:**
+- Receipt scanning.
+- Expense history.
+- Household expense organization.
+
+<sub>Status: Personal project.</sub>
+
+[Repository](https://github.com/RabbitGamesDev/MyTicket-Repo)
+
+---
+
+### <img src="https://img.shields.io/badge/05-RGS%20Content%20Forge-A855F7?style=flat-square" alt="RGS Content Forge"> — Multimodal Content Engine
+
+<div align="center">
+  <img src="assets/projects/rgs-content-forge-preview.png" alt="RGS Content Forge preview" width="80%">
+</div>
+
+**RGS Content Forge** is a lightweight content and prompt-generation tool designed to help transform different inputs into structured content.
+
+It explores multimodal workflows and content generation for different digital platforms.
+
+**Areas of focus:**
+- Multimodal input workflows.
+- Content generation.
+- Platform-oriented output formats.
+- Prompt engineering.
+
+<sub>Status: Experimental project.</sub>
+
+[Repository](https://github.com/RabbitGamesDev/RGS-CONTENT_FORGE)
+
+---
+
+## 04 — The RGS Labs Ecosystem
+
+Our projects explore different areas of technology while sharing one common goal: building useful digital products.
+
+```mermaid
+flowchart TD
+    A["RGS Labs™"] --> B["Software & Product Development"]
+    A --> C["AI & Intelligent Systems"]
+    A --> D["Digital Experiences"]
+
+    B --> E["KAILO"]
+    B --> F["MyTicket"]
+    B --> G["DataForge CLI"]
+
+    C --> H["HELIOS"]
+    C --> I["RGS Content Forge"]
+
+    D --> J["Websites"]
+    D --> K["Interfaces"]
+    D --> L["Digital Products"]
+
+    style A fill:#7C3AED,color:#fff,stroke:#A855F7
+    style E fill:#F97316,color:#fff,stroke:#F97316
+    style F fill:#18181B,color:#fff,stroke:#A855F7
+    style G fill:#18181B,color:#fff,stroke:#A855F7
+    style H fill:#18181B,color:#fff,stroke:#A855F7
+    style I fill:#18181B,color:#fff,stroke:#A855F7
+```
+
+---
+
+## 05 — Technologies & Tools
+
+The technologies we use depend on the needs and architecture of each project.
+
+<div align="center">
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java" alt="Programming languages">
+
+### Development & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,nodejs,supabase,vercel" alt="Development tools">
+
+### Design & Creative Tools
+
+<img src="https://skillicons.dev/icons?i=figma" alt="Design tools">
+
+</div>
+
+We continuously explore new technologies and improve our engineering practices as our projects evolve.
+
+---
+
+## 06 — How We Build
+
+Our development process is based on iteration rather than trying to make everything perfect from the beginning.
+
+```mermaid
+flowchart LR
+    A["Idea"] --> B["Research"]
+    B --> C["Planning"]
+    C --> D["Prototype"]
+    D --> E["Development"]
+    E --> F["Testing"]
+    F --> G["Iteration"]
+    G --> D
+
+    style A fill:#18181B,color:#fff,stroke:#7C3AED
+    style D fill:#7C3AED,color:#fff,stroke:#A855F7
+    style G fill:#18181B,color:#fff,stroke:#7C3AED
+```
 
 > [!TIP]
-> ### ⚡ "We don't just build software. We build tools people genuinely enjoy using."
+> Start small, build something functional, learn from real usage and improve it step by step.
 
 ---
 
-## 🚀 About RGS Labs™
-
-**RGS Labs™** is an independent technology studio focused on building software that solves real problems while delivering polished user experiences.
-
-Our work combines **Artificial Intelligence**, **developer tools**, **interactive web technologies**, and **game development** into products designed to be useful, intuitive, and enjoyable to use.
-
-Rather than chasing trends, every project is built around three core principles:
-
-- ⚡ **Fast** — Lightweight tools with minimal friction.
-- 🔒 **Local-first** — Privacy and user control always come first.
-- 🎯 **Professional** — Clean architecture, maintainable code, and thoughtful design.
-
----
-
-## 👋 About Me
-
-Hi! I'm the founder of **RGS Labs™**, an independent technology brand focused on building AI tools, developer software, modern websites, and digital experiences.
-
-Although RGS Labs is presented as a technology brand, behind every repository is simply a curious developer who enjoys creating useful software and constantly learning.
-
-> [!NOTE]
-> **Age Context & Vision**
-> - 🎓 Currently **15 years old**.
-> - 🛠️ Everything published here has been built while learning, experimenting, and continuously improving.
-> - 🚀 This isn't the end of the journey — *it's only the beginning.*
-
-I believe software should be elegant, practical, and enjoyable to use. Everything published here follows the same philosophy: **Build products people actually enjoy using.**
-
-<br>
-
-<details>
-<summary><b>🧠 Current Development Focus & Future Roadmap (Click to expand)</b></summary>
-
-<br>
-
-RGS Labs is currently investing most of its development time into building an ecosystem of modern software products, including:
-
-* 🤖 **Artificial Intelligence tools**
-* 💻 **Developer productivity software**
-* 🌐 **Modern web experiences**
-* 🎮 **Immersive indie games**
-* ⚙️ **Automation systems**
-* 🧩 **Experimental technologies**
-* 🚧 **SaaS** *(Future)*
-* 🚧 **Desktop Applications** *(Future)*
-* 🚧 **Open Source Ecosystem** *(Future)*
-
-Every repository published here represents a real project under active development. Some are experimental, some become production-ready products, but all of them are opportunities to learn, improve, and push RGS Labs one step further.
-
-</details>
-
----
-
-## 💡 Philosophy
-
-Great technology shouldn't feel complicated. **It should feel invisible.**
-
-The best software isn't the one with the most features. It's the one users enjoy opening every day. That philosophy guides every decision made at RGS Labs™.
-
-> [!NOTE]
-> **RGS Labs™ is currently a solo studio.**
-> Every repository, design, line of code, and experiment published here is developed independently as part of a long-term vision of building a modern technology brand.
-
----
-
-# 🚀 Featured Projects
-
-These are the projects currently driving the RGS Labs™ ecosystem. Each one focuses on solving a different problem while following our core principles: **Local-first • Fast • Professional**.
-
-<br>
-
-<table>
-<tr>
-<td width="50%">
-
-### 🛠️ DataForge CLI
-**AI-powered toolkit for developers**
-
-Analyze, understand, and document complex projects directly from your terminal using Groq-powered AI.
-
-**Highlights**
-- 🤖 AI-powered project analysis
-- 📂 Automated codebase scanning
-- 📄 Dynamic documentation generation
-- 🗺️ Architecture visualization
-- 💻 Cross-platform CLI interface
-
-**Tech Stack**<br>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq_API-F05032?style=flat-square&logo=git&logoColor=white)
-
-<br>
-
-<a href="https://rabbitgamesdev.github.io/DataForge-CLI_Website/">
-  <img src="https://img.shields.io/badge/Open_Website-2563EB?style=for-the-badge">
-</a>
-<a href="https://github.com/RabbitGamesDev/DataForge-CLI">
-  <img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github">
-</a>
-
-</td>
-<td width="50%" align="center">
-  <img src="assets/projects/dataforge-preview.png" width="100%" alt="DataForge CLI Preview"/>
-</td>
-</tr>
-</table>
-
----
-
-<table>
-<tr>
-<td width="50%" align="center">
-  <img src="assets/projects/myticket-preview.png" width="100%" alt="MyTicket Preview"/>
-</td>
-<td width="50%">
-
-### 🧾 MyTicket
-**Smart Receipt & Family Finance Management PWA**
-
-A mobile-first progressive web app built to transform family financial management by eliminating friction, tracking invisible spending, and revealing true available income.
-
-**Highlights**
-- 📸 Camera & photo receipt scanning
-- 💵 Real Available Money calculation
-- 🔍 Invisible Leaks Radar (*"Fugas Invisibles"*)
-- 🚨 Debt Rescue Route mapping
-- 🤖 Contextual personalized AI coach
-
-**Tech Stack**<br>
-![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq_API-F05032?style=flat-square&logo=git&logoColor=white)
-
-<br>
-
-<a href="https://github.com/RabbitGamesDev/MyTicket-Repo">
-  <img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github">
-</a>
-
-</td>
-</tr>
-</table>
-
----
-
-<table>
-<tr>
-<td width="50%">
-
-### 🌐 RGS Labs Website
-**The Official Home of RGS Labs™**
-
-Designed as the digital hub of every project developed inside the ecosystem.
-
-**Highlights**
-- ⚡ Ultra-lightweight performance
-- 🎨 Modern & clean UI/UX design
-- 📱 Fully responsive experience
-- 🌍 Hosted on GitHub Pages
-
-**Tech Stack**<br>
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-<br>
-
-<a href="https://rabbitgamesdev.github.io/RGS-Labs/">
-  <img src="https://img.shields.io/badge/Open_Website-2563EB?style=for-the-badge">
-</a>
-<a href="https://github.com/RabbitGamesDev/RGS-Labs">
-  <img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github">
-</a>
-
-</td>
-<td width="50%" align="center">
-  <img src="assets/projects/website-preview.png" width="100%" alt="RGS Labs Website Preview"/>
-</td>
-</tr>
-</table>
-
----
-
-<table>
-<tr>
-<td width="50%" align="center">
-  <img src="assets/projects/rgs-content-forge-preview.png" width="100%" alt="RGS Content Forge Preview"/>
-</td>
-<td width="50%">
-
-### ⚡ RGS Content Forge — Multimodal Edition
-**Zero-Backend Content Engine by RGS Labs**
-
-A lightweight multimodal prompt engine that transforms screenshots, code, and videos into tailored social media content while preserving an authentic devlog voice.
-
-**Highlights**
-- 📸 Multi-Format processing (Images, Code, Videos)
-- 🎯 Platform-targeted outputs (X, IG, LinkedIn, Devlog)
-- ⚡ Live in-card content refinement
-- 🔑 100% Client-side with local API key storage
-
-**Tech Stack**<br>
-![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-
-<br>
-
-<a href="https://github.com/RabbitGamesDev/RGS-CONTENT_FORGE">
-  <img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github">
-</a>
-
-</td>
-</tr>
-</table>
-
----
-
-# 📈 Development Activity
-
-Every repository at **RGS Labs™** evolves continuously through experimentation, iteration, and long-term development. This profile is actively maintained with regular updates.
-
-<br>
+## 07 — GitHub Activity
 
 <div align="center">
 
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=RabbitGamesDev&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github&count_private=true" alt="GitHub Stats"/>
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=RabbitGamesDev&hide_border=true&theme=tokyonight" alt="GitHub Streak"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=RabbitGamesDev&show_icons=true&theme=transparent&hide_border=true&title_color=A855F7&icon_color=7C3AED&text_color=999999" alt="GitHub statistics">
 
-  <br><br>
-
-  <img width="97%" src="https://github-readme-activity-graph.vercel.app/graph?username=RabbitGamesDev&theme=tokyonight&hide_border=true" alt="Activity Graph"/>
-
-</div>
-
----
-
-# 💻 Technologies & Stack
-
-<div align="center">
-
-  <!-- Core Tools via Skillicons -->
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,github,vscode,vercel,windows,supabase" alt="Core Technologies"/>
-
-  <br><br>
-
-  <!-- AI Models & APIs Custom Badges -->
-  <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT"/>
-  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini"/>
-  <img src="https://img.shields.io/badge/Groq_Cloud-F05032?style=for-the-badge&logo=fastapi&logoColor=white" alt="Groq"/>
-  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=apacheratapi&logoColor=white" alt="Cursor"/>
-
-</div>
-
-<br>
-
-### 🧠 Currently Learning
-
-Current focus areas of ongoing study and continuous improvement:
-
-```
-┌─────────────────────────────────────────────────────────────────────────┐
-│  🤖 Artificial Intelligence Systems    •  🧩 Software Architecture     │
-│  ⚙️ Automation & Productivity         •  🌐 Full Stack Development     │
-│  🎮 Game Development                   •  📊 UI / UX Design            │
-│  🛠️ DevOps Fundamentals                                                │
-└─────────────────────────────────────────────────────────────────────────┘
-```
-
----
-
-# 🌍 Our Vision
-
-My long-term vision is simple: **Build an ecosystem where AI, software, and design work together naturally.**
-
-Not just websites. Not just applications. **Complete digital ecosystems.**
-
-Whether it's an AI developer tool, a website, an automation workflow, or an indie horror game, our mission remains the same:
-
-- ⚡ **Build tools that save time.**
-- 🎨 **Design experiences people remember.**
-- 🔓 **Keep technology accessible.**
-- 📈 **Never stop improving.**
-
-> [!IMPORTANT]
-> **We're not trying to build more software.**
-> **We're trying to build better software.**
-
----
-
-# 👋 Behind RGS Labs
-
-Although RGS Labs™ is presented as an independent technology brand, behind every repository is simply a curious developer who enjoys building things.
-
-I started exploring programming because I loved creating ideas that didn't exist yet. Since then, that curiosity has grown into websites, AI tools, automation systems, open-source projects, and indie game development.
-
-> [!NOTE]
-> I believe age has very little to do with what someone is capable of building.
-> **Passion, consistency, and curiosity matter far more.**
-
-If you're another student, developer, or creator who wants to build meaningful things — **keep going.** Everyone starts somewhere. Maybe this profile is proof that you don't have to wait to begin.
-
-<div align="center">
-
-  <h3>🚀 Build today. Learn tomorrow. Keep building.</h3>
-
-  > **P.S.** I'm still a student. Everything you see here has been built while learning, experimenting, and making mistakes.
-  > 
-  > *If I can build this today... imagine what comes next.*
-
-</div>
-
----
-
-<div align="center">
-
-  ### Thanks for stopping by! 👋
-
-  Every repository above started as an idea. Today they're becoming products. Tomorrow they'll become something bigger.
-
-  ⭐ **If something here inspired you, consider following the journey.**
-
-  *See you in the next commit.*
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RabbitGamesDev&layout=compact&theme=transparent&hide_border=true&title_color=A855F7&text_color=999999" alt="Most used languages">
 
   <br>
 
-  <img src="./assets/logos/rgslabs-logo.png" width="80" alt="RGS Labs Logo"/>
-
-  ### **RGS Labs™**
-  *Building technology people genuinely enjoy using.*
-
-  <br>
-
-  `"One commit closer to the future."`
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=RabbitGamesDev&bg_color=00000000&color=A855F7&line=7C3AED&point=A855F7&area=true&hide_border=true" alt="GitHub contribution activity">
 
 </div>
+
+---
+
+## 08 — Beyond the Code
+
+Technology is not only about writing code.
+
+It is also about understanding problems, designing experiences, exploring ideas and learning how to turn concepts into real products.
+
+At RGS Labs, we document our process, experiment with new approaches and share selected parts of our journey.
+
+Our public content is primarily in Spanish, while our technical work remains accessible to an international audience.
+
+---
+
+## 09 — Connect With RGS Labs™
+
+<div align="center">
+
+  <a href="https://github.com/RabbitGamesDev">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+  <a href="https://www.instagram.com/rgs_labs/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
+  </a>
+  <a href="https://www.youtube.com/@RGS_Labs">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white">
+  </a>
+
+  <br><br>
+
+  <a href="https://rabbitgamesdev.github.io/RGS-Labs/">
+    <img src="https://img.shields.io/badge/Official%20Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white">
+  </a>
+
+  <br><br>
+
+  <a href="mailto:rgslabs.contact@gmail.com">
+    Contact: rgslabs.contact@gmail.com
+  </a>
+
+  <br><br>
+
+  <img src="assets/logos/rgslabs-logo.png" alt="RGS Labs logo" width="100">
+
+  **RGS Labs™**
+
+  *Building technology for what's next.*
+
+  <sub>From ideas to real products. · Mexico</sub>
+
+</div>
+
+<!-- ========================================================= -->
+<!-- END OF RGS LABS README                                    -->
+<!-- ========================================================= -->
