@@ -87,7 +87,7 @@ A selection of projects developed within the RGS Labs ecosystem.
 ### <img src="https://img.shields.io/badge/01-KAILO-F97316?style=flat-square" alt="KAILO"> — Business Management Platform
 
 <div align="center">
-  <img src="assets/projects/website-preview.png" alt="KAILO project preview" width="50%">
+  <img src="assets/projects/kailo-preview.png" alt="KAILO project preview" width="50%">
 </div>
 
 **KAILO** is our flagship SaaS product in development, designed to help business owners and teams organize their operations through a unified CRM experience.
