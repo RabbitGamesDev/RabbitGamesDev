@@ -321,7 +321,7 @@ Our public content is primarily in Spanish, while our technical work remains acc
 
   <br><br>
 
-  <img src="assets/logos/rgslabs-logo.png" alt="RGS Labs logo" width="100">
+  <img src="assets/logos/RGSLabs.png" alt="RGS Labs logo" width="100">
 
   **RGS Labs™**
 
