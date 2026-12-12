@@ -6,7 +6,7 @@
 
 <div align="center">
 
-  <img src="assets/banners/banner-main.png" alt="RGS Labs — Technology, AI & Digital Experiences" width="100%">
+  <img src="assets/banners/RGSLabs Banner.png" alt="RGS Labs — Technology, AI & Digital Experiences" width="100%">
 
   <br>
 
